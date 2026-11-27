@@ -1,0 +1,12 @@
+{
+  "version": "1.0.7",
+  "channel": "early-access",
+  "built_on": "2026-11-27",
+  "source_revision": "c8e1da8ba78c277f3e2f69f8a6f419935359dc5b",
+  "alembic_head": "0063_network_names_per_parent",
+  "windows_authenticode": "unsigned",
+  "validation": {
+    "windows": "Bundled runtime and upgrade verification under Wine",
+    "linux": "Bundled runtime and installer archive verification"
+  }
+}

@@ -1,0 +1,2 @@
+c4d5d16f3dc12d64f6d075761d194cd289829013d131bfe21f4fde5c29a86994  Netory-Windows-x64.zip
+a48770a445d5a6411b700a819c53d691ca95c556fb8fe3aaab1c4bdc43ff5bdb  Netory-Setup.exe

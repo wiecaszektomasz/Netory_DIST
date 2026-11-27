@@ -1,0 +1,2 @@
+32ad802537e93f5714e8dd5ee83e3e181fc893e4e6f3d31bcecafbe9af144d23  Netory-1.0.7-Linux.tar.gz
+550d6335d65eeee8561c3a1c3e698df3e35346740b62a8dbeda5d4a8e19c8ac4  install.sh
