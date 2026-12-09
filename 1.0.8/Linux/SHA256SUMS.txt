@@ -1,0 +1,2 @@
+9839d665586e52c1b88b4a042fa2e693294642cb03a8b26f65c9b324f256cb68  Netory-1.0.8-Linux.tar.gz
+3cba2fa9be068d92947f6ccfd9ddd9445a7d8bca57f71a45bfaaa4f76b3edd37  install.sh
